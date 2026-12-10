@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/dist-ssr
+**/coverage
+**/logs
+**/.git
+**/.env
+**/.env.*
+**/*.log
+.git
+.env
+.env.*
